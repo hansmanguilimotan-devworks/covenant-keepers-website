@@ -93,15 +93,25 @@ body {
 .logo-wrap {
   display: flex;
   align-items: center;
-  gap: 10px;
   text-decoration: none;
   color: inherit;
 }
 
-.logo-mark {
-  font-size: 30px;
-  line-height: 1;
-  color: var(--navy);
+.logo-wordmark {
+  height: 72px;
+  width: auto;
+  display: block;
+}
+
+.logo-title,
+.logo-subtitle {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .logo-wordmark {
+    height: 52px;
+  }
 }
 
 .logo-title {
@@ -525,7 +535,7 @@ body {
 
 .donate-banner {
   min-height: 320px;
-  background-image: url("https://images.unsplash.com/photo-1504052434569-70ad5836ab65?auto=format&fit=crop&w=1920&q=80");
+  background-image: url("assets/images/donate/donate-banner.png");
   background-size: cover;
   background-position: center;
   position: relative;
